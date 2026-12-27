@@ -119,8 +119,11 @@ require("noice").setup()
 vim.pack.add {
     "https://github.com/rafamadriz/friendly-snippets",
     "https://github.com/saghen/blink.cmp",
+    "https://github.com/saghen/blink.lib",
 }
-require("blink.cmp").setup()
+local cmp = require("blink.cmp")
+cmp.build():pwait()
+cmp.setup()
 
 -- LSP
 vim.pack.add {
