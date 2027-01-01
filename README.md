@@ -7,5 +7,6 @@ cd dotfiles
 stow -t $HOME tmux
 stow -t $HOME nvim
 stow -t $HOME neofetch
+stow -t $HOME herdr-app
 ......
 ```
