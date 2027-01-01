@@ -1,0 +1,28 @@
+# Ignore everything by default
+/*
+
+# Keep Git configuration
+!.gitignore
+
+# User settings
+!settings.json
+!keys.json
+
+# Custom layouts
+!layouts/
+layouts/*
+!layouts/custom-*.json
+
+# Custom mods
+!mods/
+mods/*
+!mods/custom-*/
+
+# Custom themes
+!themes/
+themes/*
+!themes/custom-*.json
+
+# Personal agent instructions
+!AGENTS.local.md
+!CLAUDE.md
